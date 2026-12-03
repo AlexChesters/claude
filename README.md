@@ -20,7 +20,6 @@ The repo can be cloned anywhere.
 ```sh
 git clone git@github.com:AlexChesters/claude.git ~/code/claude
 cd ~/code/claude
-./install.sh --dry-run   # preview what will change
 ./install.sh
 ```
 
@@ -59,8 +58,4 @@ The script links every file under `config/`, so there's no list to update. Folde
 
 ## Undoing the setup
 
-```sh
-./install.sh --uninstall
-```
-
-This removes every symlink that points into this repo. Where a `.bak` file exists, it's restored. Otherwise a plain copy of the repo version is put in place, so you never end up with a missing file.
+Delete the symlinks in `~/.claude` and rename the `.bak` files back, or copy the files from `config/` into place.
