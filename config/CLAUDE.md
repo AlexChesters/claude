@@ -11,6 +11,9 @@
     - `ios/`
     - `android/`
 
+# Git
+- Make changes on a branch and merge them through a pull request rather than committing directly to the default branch
+
 # AWS
 - Prefer `eu-west-1` unless another region is specified by the user or required due to service availability
 - Use named profiles to access AWS accounts
