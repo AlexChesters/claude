@@ -1,0 +1,15 @@
+# Machine-specific or sensitive Claude Code files that should never be committed
+settings.local.json
+.credentials.json
+*.bak
+*.bak.*
+
+# Claude Code runtime state
+projects/
+todos/
+statsig/
+shell-snapshots/
+ide/
+logs/
+
+.DS_Store
