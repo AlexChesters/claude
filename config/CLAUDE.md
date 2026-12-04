@@ -21,6 +21,7 @@
 out-of-band if the session on this machine has expired
 - All changes must be made through CloudFormation unless an alternative approach is explicitly agreed with the
 user
+- Use Secrets Manager to store secrets in JSON key/value pairs, even if there is only a single secret
 
 ## CloudFormation
 - Use YAML for CloudFormation templates with a `.yml` file extension
