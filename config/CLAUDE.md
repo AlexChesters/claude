@@ -27,7 +27,8 @@ user
 - Use YAML for CloudFormation templates with a `.yml` file extension
 - Do not include blank lines between resources
 - Prefer short form for CloudFormation functions where possible (`!Sub` instead of `!Fn::Sub`)
-- Prefer `Fn::ToJsonString` (requires the `AWS::LanguageExtensions` transform) over inline JSON strings
+- Use `Fn::ToJsonString` (`!ToJsonString`) instead of hand-written JSON strings wherever a property expects JSON, to avoid quoting/escaping and keep values YAML-native
+  - Requires `Transform: AWS::LanguageExtensions` on the template; add it if missing
   ```yaml
   # before
   ParameterOverrides: '{"HostedZoneId": "#{DnsVariables.HostedZoneId}"}'
